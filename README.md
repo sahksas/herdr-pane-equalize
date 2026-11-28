@@ -3,7 +3,7 @@
 A mod for the [Herdr](https://herdr.dev) desktop app. Double-click the boundary between two
 side-by-side panes and every pane in that row becomes the same width.
 
-![pane-equalize](preview.png)
+![A double-click between two panes evens out a row of three](docs/demo.gif)
 
 It is Herdr's own pane header with this one addition, so the header looks and works as before: the
 program's icon, the name, the folder, the agent's status, and the split, zoom and close buttons.
